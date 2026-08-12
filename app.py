@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 import datetime as dt
 
-# Taller 2 - Ramas - Modificación en rama personal de Camilo
+# Taller 2 - Publicación en GitHub - Cambio sincronizado
 
 app = dash.Dash(
     __name__,
